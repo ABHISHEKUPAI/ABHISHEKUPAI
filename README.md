@@ -154,7 +154,7 @@ An AI-powered platform exploring how specialized AI agents can assist and orches
 
 `Agentic AI` `Multi-Agent Systems` `LLMs` `Hardware Engineering` `Automation`
 
-Repository: [Silicon Architect](https://github.com/amFOSS/zero-one)
+Repository: [Silicon Architect]([https://github.com/amFOSS/zero-one](https://github.com/ABHISHEKUPAI/ZeroOne-amFOSS-.git))
 
 ---
 
