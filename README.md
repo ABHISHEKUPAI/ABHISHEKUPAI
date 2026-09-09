@@ -19,7 +19,7 @@
 
 ## About Me
 
-I'm a **B.Tech Computer Science & Engineering (Artificial Intelligence) student **, focused on building practical AI systems, intelligent applications, and data-driven software.
+I'm a **B.Tech Computer Science & Engineering (Artificial Intelligence) student**, focused on building practical AI systems, intelligent applications, and data-driven software.
 
 My interests lie at the intersection of:
 
@@ -28,12 +28,12 @@ My interests lie at the intersection of:
 I enjoy taking ideas from **concept → architecture → implementation → deployment** and learning by building real-world projects.
 
 - Building AI and Agentic AI applications
-- Developing a strong foundation in Machine Learning and Deep Learning
+- Developing expertise in Machine Learning and Deep Learning
 - Working with data analysis and machine learning workflows
 - Building full-stack applications using React and Next.js
 - Strengthening Data Structures and Algorithms
 - Participating in hackathons and buildathons
-- Exploring deployment, cloud technologies, and production AI systems
+- Exploring cloud technologies and production AI systems
 
 ---
 
@@ -153,6 +153,8 @@ An AI-powered platform exploring how specialized AI agents can assist and orches
 **Technologies / Concepts**
 
 `Agentic AI` `Multi-Agent Systems` `LLMs` `Hardware Engineering` `Automation`
+
+Repository: [Silicon Architect](https://github.com/amFOSS/zero-one)
 
 ---
 
