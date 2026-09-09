@@ -19,7 +19,7 @@
 
 ## About Me
 
-I'm a **B.Tech Computer Science & Engineering (Artificial Intelligence) student at Amrita Vishwa Vidyapeetham**, focused on building practical AI systems, intelligent applications, and data-driven software.
+I'm a **B.Tech Computer Science & Engineering (Artificial Intelligence) student **, focused on building practical AI systems, intelligent applications, and data-driven software.
 
 My interests lie at the intersection of:
 
