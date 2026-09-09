@@ -8,8 +8,8 @@
   <a href="https://www.linkedin.com/in/abhishek-u-pai/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/ABHISHEKUPAI">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="mailto:abhishekupai6055@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -27,13 +27,13 @@ My interests lie at the intersection of:
 
 I enjoy taking ideas from **concept → architecture → implementation → deployment** and learning by building real-world projects.
 
-* Building AI and Agentic AI applications
-* Developing a strong foundation in Machine Learning and Deep Learning
-* Working with data analysis and machine learning workflows
-* Building full-stack applications using React and Next.js
-* Strengthening Data Structures and Algorithms
-* Participating in hackathons and buildathons
-* Exploring deployment, cloud technologies, and production AI systems
+- Building AI and Agentic AI applications
+- Developing a strong foundation in Machine Learning and Deep Learning
+- Working with data analysis and machine learning workflows
+- Building full-stack applications using React and Next.js
+- Strengthening Data Structures and Algorithms
+- Participating in hackathons and buildathons
+- Exploring deployment, cloud technologies, and production AI systems
 
 ---
 
@@ -65,7 +65,7 @@ Machine Learning • Classification • Regression • Clustering • Ensemble L
 
 LLM Applications • Retrieval-Augmented Generation • AI Agents • Agentic Workflows • Multi-Agent Systems • MCP
 
-### Data Analysis
+### Data Analysis & Cloud
 
 <p>
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
@@ -117,14 +117,14 @@ Completed hands-on learning focused on **data analysis and working with data usi
 
 Key areas include:
 
-* Data analysis workflows
-* Data processing and transformation
-* Exploratory data analysis
-* Data visualization
-* Working with cloud-based data
-* Applying analytical techniques to real-world datasets
+- Data analysis workflows
+- Data processing and transformation
+- Exploratory data analysis
+- Data visualization
+- Working with cloud-based data
+- Applying analytical techniques to real-world datasets
 
-This experience helped build the foundation for my transition from **data analysis → machine learning → AI engineering**.
+This experience helped build the foundation for my progression from **data analysis → machine learning → AI engineering**.
 
 ---
 
@@ -197,12 +197,12 @@ I enjoy using hackathons and buildathons to turn ideas into working products und
 
 Areas I've explored include:
 
-* Agentic AI
-* AI-powered automation
-* AI and payments
-* Hardware engineering automation
-* Full-stack AI applications
-* Model Context Protocol
+- Agentic AI
+- AI-powered automation
+- AI and payments
+- Hardware engineering automation
+- Full-stack AI applications
+- Model Context Protocol
 
 > **Build → Break → Learn → Improve → Ship**
 
@@ -226,66 +226,3 @@ Multi-Agent Systems
 MLOps & Deployment
       ↓
 Production AI Systems
-```
-
-Alongside AI, I'm continuously strengthening:
-
-**Data Structures & Algorithms → System Design → Software Engineering**
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ABHISHEKUPAI&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABHISHEKUPAI&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
-
----
-
-## GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ABHISHEKUPAI&theme=transparent&hide_border=true" />
-
-</div>
-
----
-
-## Long-Term Goal
-
-To become a strong **AI/ML Engineer** capable of taking an idea from experimentation and research to a reliable, production-grade system.
-
-I'm particularly interested in:
-
-**AI × Software Engineering × Agents × Data × Entrepreneurship**
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/abhishek-u-pai/">
-<img src="https://img.shields.io/badge/LinkedIn-Abhishek_U_Pai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/ABHISHEKUPAI">
-<img src="https://img.shields.io/badge/GitHub-ABHISHEKUPAI-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Build things that are slightly beyond what you know.
-
-**Always learning. Always building.**
-
-</div>
