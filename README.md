@@ -2,14 +2,19 @@
 
 # Abhishek U Pai
 
-### AI/ML • Agentic AI • Data Analysis • Full-Stack Development
+**AI Engineer · Agentic Systems · Cloud-Native ML & Full-Stack**
+
+B.Tech Computer Science & Engineering (Artificial Intelligence) student building production RAG systems, multi-agent workflows, Kubernetes-native ML tooling, and full-stack applications.
 
 <p>
+  <a href="https://github.com/ABHISHEKUPAI">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
   <a href="https://www.linkedin.com/in/abhishek-u-pai/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:abhishekupai6055@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -19,212 +24,134 @@
 
 ## About Me
 
-I'm a **B.Tech Computer Science & Engineering (Artificial Intelligence) student**, focused on building practical AI systems, intelligent applications, and data-driven software.
+I focus on engineering practical AI and software systems from **architecture → implementation → evaluation → deployment**. My work spans open-source cloud-native AI infrastructure, retrieval-augmented generation (RAG), multi-agent orchestration, and full-stack product engineering.
 
-My interests lie at the intersection of:
-
-**Artificial Intelligence × Machine Learning × Agentic AI × Data × Software Engineering**
-
-I enjoy taking ideas from **concept → architecture → implementation → deployment** and learning by building real-world projects.
-
-- Building AI and Agentic AI applications
-- Developing expertise in Machine Learning and Deep Learning
-- Working with data analysis and machine learning workflows
-- Building full-stack applications using React and Next.js
-- Strengthening Data Structures and Algorithms
-- Participating in hackathons and buildathons
-- Exploring cloud technologies and production AI systems
+- **Open Source & Cloud-Native AI**: Contributing to Kubeflow ecosystems across RAG ingestion pipelines, MCP tooling, and Kubernetes dataset cache initializers.
+- **Applied AI & Agentic Systems**: Designing stateful multi-agent architectures, hybrid dense + sparse retrieval, context compression, and evaluation/observability pipelines.
+- **Full-Stack & Backend Engineering**: Shipping typed APIs, real-time WebSocket services, relational database migrations, and modern React/Next.js interfaces.
 
 ---
 
-## Technical Skills
+## Open Source Contributions
 
-### Artificial Intelligence & Machine Learning
+### Kubeflow Docs Agent — [`kubeflow/docs-agent`](https://github.com/kubeflow/docs-agent)
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTensor-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PyMC-000000?style=for-the-badge" />
-</p>
+Contributed across the RAG ingestion pipeline, MCP server context compressor, embedding configuration, and documentation:
 
-Machine Learning • Classification • Regression • Clustering • Ensemble Learning • Cross Validation • Feature Engineering • Model Evaluation
+- **Contextual Chunk Retrieval**: Implemented document and section breadcrumb enrichment, sentinel-delimited chunking, code-fence re-wrapping, and Markdown table header retention across the canonical RAG v4 ingestion and citation pipeline (`canonical_rag_ingest.py`, `citations.py`, `milvus_store.py`, `incremental-pipeline.py`).
+- **Structure-Preserving Context Compressor**: Updated the MCP server compressor (`compressor.py`) to preserve Markdown headings, lists, quote boundaries, code fences, and multi-row tables under separator-aware character budgets, backed by unit tests.
+- **TEI Embeddings & KFP Configuration**: Parameterized Text Embeddings Inference (`max_tei_chars`) limits and BGE query-prefix configuration across Kubeflow Pipelines (KFP) components, Helm charts, ConfigMaps, and Terraform; modernized docs for the Flo assistant, FastMCP tools, and Milvus defaults.
 
-### Generative AI & Agentic AI
-
-<p>
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI_Agents-000000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic_AI-5E35B1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" />
-</p>
-
-LLM Applications • Retrieval-Augmented Generation • AI Agents • Agentic Workflows • Multi-Agent Systems • MCP
-
-### Data Analysis & Cloud
-
-<p>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-Data Cleaning • Exploratory Data Analysis • Data Visualization • Statistical Analysis • Data Processing • Cloud Data Workflows
-
-### Programming Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
-
-### Web Development
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-</p>
-
-### Tools & Infrastructure
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
+`Python` `FastMCP` `Milvus` `Kubeflow Pipelines` `TEI` `Helm` `Terraform` `Pytest`
 
 ---
 
-## Experience & Learning
+### Kubeflow Trainer — [`kubeflow/trainer`](https://github.com/kubeflow/trainer)
 
-### Google Cloud — Data Analysis
+Contributed reliability and idempotency improvements to the dataset cache initializer:
 
-Completed hands-on learning focused on **data analysis and working with data using Google Cloud technologies**.
+- **Idempotent `LeaderWorkerSet` Creation**: Hardened `pkg/initializers/dataset/cache.py` against Kubernetes `409 AlreadyExists` conflicts on retries by validating owner UIDs, spec parity, and parsed Kubernetes resource quantity comparisons (`parse_quantity`), with comprehensive unit test coverage.
 
-Key areas include:
-
-- Data analysis workflows
-- Data processing and transformation
-- Exploratory data analysis
-- Data visualization
-- Working with cloud-based data
-- Applying analytical techniques to real-world datasets
-
-This experience helped build the foundation for my progression from **data analysis → machine learning → AI engineering**.
+`Python` `Kubernetes` `LeaderWorkerSet` `Pytest`
 
 ---
 
 ## Featured Projects
 
-### AgentPay
+### AgentPay — [`ABHISHEKUPAI/agentpay`](https://github.com/ABHISHEKUPAI/agentpay)
+**Agentic Commerce & Gated Payment Engine**
 
-**AI-powered commerce and payment system**
+An AI-powered shopping and payment system enabling intelligent agents to navigate multi-merchant catalogs, optimize basket recommendations under budget constraints, trigger policy-bounded cart recovery, and enforce gated, HMAC-verified checkout execution.
 
-An AI-powered shopping and payment concept exploring how intelligent agents can improve the online purchasing experience by understanding user intent, budget constraints, products, and recommendations.
-
-**Technologies / Concepts**
-
-`Agentic AI` `LLMs` `E-Commerce` `Recommendation Systems` `Payments` `Next.js`
-
-Repository: [AgentPay](https://github.com/ABHISHEKUPAI/agentpay)
+`Agentic AI` `LLMs` `Next.js` `FastAPI` `E-Commerce` `Payments`
 
 ---
 
-### Silicon Architect
+### Silicon Architect — [`ABHISHEKUPAI/ZeroOne-amFOSS-`](https://github.com/ABHISHEKUPAI/ZeroOne-amFOSS-)
+**AI-Powered Semiconductor Engineering Platform**
 
-**AI-powered semiconductor engineering platform**
+A multi-agent engineering platform exploring how specialized AI agents can coordinate and automate stages of the semiconductor design and hardware engineering workflow.
 
-An AI-powered platform exploring how specialized AI agents can assist and orchestrate parts of the semiconductor design workflow.
-
-**Technologies / Concepts**
-
-`Agentic AI` `Multi-Agent Systems` `LLMs` `Hardware Engineering` `Automation`
-
-Repository: [Silicon Architect](https://github.com/ABHISHEKUPAI/ZeroOne-amFOSS-.git)
+`Multi-Agent Systems` `Agentic AI` `LLMs` `Automation` `Full-Stack`
 
 ---
 
-### Full-Stack Applications
+## Technical Skills
 
-Building modern applications using:
+### AI, Machine Learning & Computer Vision
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/PyMC-181717?style=flat-square" alt="PyMC" />
+  <img src="https://img.shields.io/badge/PyTensor-181717?style=flat-square" alt="PyTensor" />
+</p>
 
-`React` → `Next.js` → `APIs` → `Backend Services` → `Databases`
+`Supervised & Unsupervised ML` · `Computer Vision` · `Speech-to-Text (Whisper)` · `Feature Engineering` · `Cross-Validation & Model Evaluation` · `Exploratory Data Analysis`
 
-I enjoy combining full-stack engineering with AI capabilities to build intelligent products.
+### Generative AI, RAG & Agentic Systems
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP_/_FastMCP-111827?style=flat-square" alt="MCP / FastMCP" />
+  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square" alt="Milvus" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Langfuse-111827?style=flat-square" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/LiteLLM-412991?style=flat-square" alt="LiteLLM" />
+</p>
+
+`Multi-Agent Orchestration` · `Hybrid Retrieval (Dense + BM25)` · `Cross-Encoder Reranking` · `Context Compression` · `Text Embeddings Inference (TEI)` · `Agent Evaluation & OTLP Tracing`
+
+### Cloud, MLOps & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Kubeflow-0F52BA?style=flat-square" alt="Kubeflow" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+### Backend, Databases & Testing
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Alembic-111827?style=flat-square" alt="Alembic" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
+</p>
+
+`REST APIs` · `WebSockets` · `Schema Migrations` · `Rate Limiting & Auth (JWT)` · `Static Typing (Mypy)` · `Unit & Integration Testing`
+
+### Languages & Frontend
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+</p>
 
 ---
 
-## Areas of Interest
+## Experience & Continuous Learning
 
-<table>
-<tr>
-<td align="center"><b>Artificial Intelligence</b></td>
-<td align="center"><b>Machine Learning</b></td>
-<td align="center"><b>Deep Learning</b></td>
-<td align="center"><b>Agentic AI</b></td>
-</tr>
-<tr>
-<td align="center"><b>LLMs</b></td>
-<td align="center"><b>Computer Vision</b></td>
-<td align="center"><b>NLP</b></td>
-<td align="center"><b>Data Analysis</b></td>
-</tr>
-<tr>
-<td align="center"><b>Full-Stack Engineering</b></td>
-<td align="center"><b>Algorithms & DSA</b></td>
-<td align="center"><b>MLOps</b></td>
-<td align="center"><b>AI Infrastructure</b></td>
-</tr>
-</table>
+- **Google Cloud — Data Analysis**: Hands-on training in cloud-based data workflows, exploratory data analysis, transformation pipelines, and analytical visualization—forming the foundation for my work across ML and production AI engineering.
+- **Hackathons & Rapid Prototyping**: Building end-to-end AI, agentic automation, and full-stack products under real-world constraints.
 
----
-
-## Hackathons & Building
-
-I enjoy using hackathons and buildathons to turn ideas into working products under real-world constraints.
-
-Areas I've explored include:
-
-- Agentic AI
-- AI-powered automation
-- AI and payments
-- Hardware engineering automation
-- Full-stack AI applications
-- Model Context Protocol
-
-> **Build → Break → Learn → Improve → Ship**
-
----
-
-## Currently Learning
-
-```text
-Machine Learning
-      ↓
-Deep Learning
-      ↓
-PyTorch
-      ↓
-LLMs & Transformers
-      ↓
-RAG & AI Agents
-      ↓
-Multi-Agent Systems
-      ↓
-MLOps & Deployment
-      ↓
-Production AI Systems
+<div align="center">
+  <sub>Build → Measure → Refine → Ship</sub>
+</div>
