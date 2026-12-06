@@ -26,33 +26,9 @@ B.Tech Computer Science & Engineering (Artificial Intelligence) student building
 
 I focus on engineering practical AI and software systems from **architecture → implementation → evaluation → deployment**. My work spans open-source cloud-native AI infrastructure, retrieval-augmented generation (RAG), multi-agent orchestration, and full-stack product engineering.
 
-- **Open Source & Cloud-Native AI**: Contributing to Kubeflow ecosystems across RAG ingestion pipelines, MCP tooling, and Kubernetes dataset cache initializers.
+- **Open Source & Cloud-Native AI**: Contributing to open-source AI ecosystems, RAG pipelines, and Kubernetes-native ML infrastructure.
 - **Applied AI & Agentic Systems**: Designing stateful multi-agent architectures, hybrid dense + sparse retrieval, context compression, and evaluation/observability pipelines.
 - **Full-Stack & Backend Engineering**: Shipping typed APIs, real-time WebSocket services, relational database migrations, and modern React/Next.js interfaces.
-
----
-
-## Open Source Contributions
-
-### Kubeflow Docs Agent — [`kubeflow/docs-agent`](https://github.com/kubeflow/docs-agent)
-
-Contributed across the RAG ingestion pipeline, MCP server context compressor, embedding configuration, and documentation:
-
-- **Contextual Chunk Retrieval**: Implemented document and section breadcrumb enrichment, sentinel-delimited chunking, code-fence re-wrapping, and Markdown table header retention across the canonical RAG v4 ingestion and citation pipeline (`canonical_rag_ingest.py`, `citations.py`, `milvus_store.py`, `incremental-pipeline.py`).
-- **Structure-Preserving Context Compressor**: Updated the MCP server compressor (`compressor.py`) to preserve Markdown headings, lists, quote boundaries, code fences, and multi-row tables under separator-aware character budgets, backed by unit tests.
-- **TEI Embeddings & KFP Configuration**: Parameterized Text Embeddings Inference (`max_tei_chars`) limits and BGE query-prefix configuration across Kubeflow Pipelines (KFP) components, Helm charts, ConfigMaps, and Terraform; modernized docs for the Flo assistant, FastMCP tools, and Milvus defaults.
-
-`Python` `FastMCP` `Milvus` `Kubeflow Pipelines` `TEI` `Helm` `Terraform` `Pytest`
-
----
-
-### Kubeflow Trainer — [`kubeflow/trainer`](https://github.com/kubeflow/trainer)
-
-Contributed reliability and idempotency improvements to the dataset cache initializer:
-
-- **Idempotent `LeaderWorkerSet` Creation**: Hardened `pkg/initializers/dataset/cache.py` against Kubernetes `409 AlreadyExists` conflicts on retries by validating owner UIDs, spec parity, and parsed Kubernetes resource quantity comparisons (`parse_quantity`), with comprehensive unit test coverage.
-
-`Python` `Kubernetes` `LeaderWorkerSet` `Pytest`
 
 ---
 
@@ -115,6 +91,8 @@ A multi-agent engineering platform exploring how specialized AI agents can coord
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
+
+`Kubeflow Pipelines (KFP)` · `Kubernetes Client & LeaderWorkerSet` · `Idempotent Resource Provisioning` · `Infrastructure as Code` · `CI/CD`
 
 ### Backend, Databases & Testing
 <p>
